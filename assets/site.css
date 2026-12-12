@@ -222,8 +222,8 @@ a[aria-current="page"] .tick { box-shadow: 0 0 0 3px color-mix(in srgb, var(--ac
 .p-t { font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; margin: 0; }
 .p-links { font-size: .92rem; color: var(--ink-2); margin: .5rem 0 0; }
 @media (hover: hover) and (min-width: 821px) {
-  .p-links { overflow: hidden; max-height: 0; transition: max-height .45s var(--ease), opacity .3s, margin .4s var(--ease); display: block; }
-  .principle:hover .p-links, .principle:focus-within .p-links, .principle.is-current .p-links { max-height: 4rem; opacity: 1; margin-top: .5rem; }
+  .p-links { opacity: .5; transform: translateX(-6px); transition: opacity .3s, transform .4s var(--ease); }
+  .principle:hover .p-links, .principle:focus-within .p-links, .principle.is-current .p-links { opacity: 1; transform: none; }
 }
 @media (max-width: 820px) {
   .principles-grid { grid-template-columns: 1fr; }
@@ -279,7 +279,7 @@ a[aria-current="page"] .tick { box-shadow: 0 0 0 3px color-mix(in srgb, var(--ac
 @media (max-width: 640px) { .doc-row { grid-template-columns: 1fr auto; } .doc-kind { grid-column: 1 / -1; margin-bottom: -.8rem; } }
 
 .scripture { padding: clamp(3rem, 8vw, 7rem) 0; background: var(--surface); border-block: 1px solid var(--line); }
-.verse { margin: 1.75rem 0; padding: 0 0 0 1.4rem; border-left: 3px solid var(--accent); }
+.verse { margin: 1.75rem 0; padding: 0 0 0 1.4rem; border-left: 1px solid var(--control); }
 .verse p { font-family: var(--serif); font-style: italic; font-size: 1.25rem; line-height: 1.5; margin: 0 0 .4rem; padding-bottom: .1em; }
 .verse footer { font-size: .88rem; color: var(--ink-2); letter-spacing: .04em; }
 .verse-lg { border: 0; padding: 0; max-width: 900px; margin: 0 auto; text-align: center; }
